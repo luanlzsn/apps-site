@@ -1,0 +1,2401 @@
+{
+  "site": {
+    "title": {
+      "en": "AppBot — Independent iOS apps",
+      "zh": "AppBot — 独立 iOS 应用"
+    },
+    "tagline": {
+      "en": "Independent iOS apps",
+      "zh": "独立 iOS 应用"
+    },
+    "author": "Lisha Gan",
+    "contact": "luanlzsn@gmail.com",
+    "defaultLang": "en"
+  },
+  "apps": [
+    {
+      "id": "ScentLedger",
+      "slug": "scent-ledger",
+      "online": false,
+      "bundleId": "com.luan.scentledger",
+      "adamId": "6831947139",
+      "accent": "#7A2E3A",
+      "surfaces": {
+        "paper": "#F7F2ED",
+        "ink": "#2C2430"
+      },
+      "metaphor": "AtomizerTray",
+      "category": "Lifestyle",
+      "i18n": {
+        "en": {
+          "name": "Sillage",
+          "nameFull": "Sillage: Perfume Tracker",
+          "tagline": "See what’s left, and what you wore today",
+          "summary": "A private record of the bottles you actually own. Check how much is left, and log what you sprayed today. No social feed, and no online encyclopedia.",
+          "promo": "Keep your bottles on your phone. Check what’s left, and log today’s scent in two taps—even offline.",
+          "features": [
+            "See how much is left in each bottle at a glance",
+            "Log what you wore today in two taps, including layered scents",
+            "Filter by occasion and season, and bring back bottles you haven’t worn in a while",
+            "Your wear history stays on this device",
+            "Export or import your data; no account needed",
+            "Works fully offline—no ads, and no server"
+          ],
+          "storeUrl": null
+        },
+        "zh": {
+          "name": "余香",
+          "nameFull": "余香：香水余量与佩戴记录",
+          "tagline": "看看还剩多少，记下今天喷了哪瓶",
+          "summary": "给你自己的香水做一份私人记录：每瓶还剩多少、今天喷了哪支。不用发到网上，也不用联网查百科。",
+          "promo": "香水记录留在手机里。看看还剩多少，两步记下今天喷了哪瓶，断网也能用。",
+          "features": [
+            "一眼看到每瓶还剩多少",
+            "两步记下今天喷了哪瓶，也可以记叠香",
+            "按场合和季节筛选，也可以把很久没喷的瓶子找回来",
+            "佩戴记录留在这台手机里",
+            "可以导出或导入自己的数据，不用注册",
+            "完全离线，没有广告，也不用联网"
+          ],
+          "storeUrl": null
+        }
+      },
+      "assets": {
+        "icon": null,
+        "screenshots": [
+          {
+            "src": "assets/ScentLedger/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/ScentLedger/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/ScentLedger/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/ScentLedger/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/ScentLedger/screenshots/05.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/ScentLedger/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/ScentLedger/privacy.html",
+        "terms": "content/legal/ScentLedger/terms.html"
+      }
+    },
+    {
+      "id": "NutriFolio",
+      "slug": "nutri-folio",
+      "online": false,
+      "bundleId": "com.luan.nutrifolio",
+      "adamId": "6832395691",
+      "accent": "#D4722A",
+      "surfaces": {
+        "kraft": "#EDE6D9",
+        "ink": "#1C2430"
+      },
+      "metaphor": "ChopBoardIndex",
+      "category": "Health & Fitness",
+      "i18n": {
+        "en": {
+          "name": "Food Ruler",
+          "nameFull": "Food Ruler: Nutrient Lookup",
+          "tagline": "Look up nutrients offline, and compare side by side",
+          "summary": "Check potassium, protein, amino acids, and other nutrients for the foods you eat—on your phone, even without a connection. This is a reference, not a calorie-tracking social app.",
+          "promo": "Look up foods offline. See the nutrients, and compare up to three side by side.",
+          "features": [
+            "Search foods and see their nutrient details",
+            "Browse and sort by potassium, protein, fiber, and more",
+            "Compare up to three foods at the same serving size",
+            "Optionally jot down what you ate today—just for yourself",
+            "Food data is built in, based on the public USDA database; no account needed",
+            "For reference only, not medical advice"
+          ],
+          "storeUrl": null
+        },
+        "zh": {
+          "name": "食尺",
+          "nameFull": "食尺：营养素与成分速查",
+          "tagline": "离线查营养，还能并排对比",
+          "summary": "在手机里查食材的营养成分，比如钾、蛋白质、氨基酸，也可以把几种食物放在一起比一比。不是卡路里打卡应用，也不用联网。",
+          "promo": "离线查营养。搜食材、看成分，最多三种并排对比。",
+          "features": [
+            "搜索食材，查看营养成分",
+            "按钾、蛋白质、纤维等营养素浏览和排序",
+            "最多三种食物按相同份量对比",
+            "也可以随手记下今天吃了什么，只留给自己看",
+            "食物数据做在应用里，来自公开的 USDA 数据库，不用注册也能查",
+            "仅供参考，不能代替医疗建议"
+          ],
+          "storeUrl": null
+        }
+      },
+      "assets": {
+        "icon": null,
+        "screenshots": [
+          {
+            "src": "assets/NutriFolio/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/NutriFolio/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/NutriFolio/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/NutriFolio/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/NutriFolio/screenshots/05.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/NutriFolio/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/NutriFolio/privacy.html",
+        "terms": "content/legal/NutriFolio/terms.html"
+      }
+    },
+    {
+      "id": "MatFolio",
+      "slug": "mat-folio",
+      "online": false,
+      "bundleId": "com.luan.matfolio",
+      "adamId": "6832398864",
+      "accent": "#C45C38",
+      "surfaces": {
+        "cork": "#D9C4A8",
+        "rice": "#F6F1E8",
+        "ink": "#1E2A24"
+      },
+      "metaphor": "WebbingStudio",
+      "category": "Health & Fitness",
+      "i18n": {
+        "en": {
+          "name": "Practice Loop",
+          "nameFull": "Practice Loop: Yoga Sessions",
+          "tagline": "Start a practice in two taps, even offline",
+          "summary": "Begin a yoga session on your phone: ready-made classes, pose guidance, and voice cues, with your practice history kept on the device. No video-class subscription, and no account.",
+          "promo": "Start practicing in two taps. Offline sessions, pose guidance, and voice cues all live on your phone.",
+          "features": [
+            "Open the app and start practicing in two taps",
+            "More than a dozen built-in sessions, with difficulty and focus labels",
+            "Each pose includes alignment guidance",
+            "Full-screen practice: skip when you need to; voice cues also work in airplane mode",
+            "Duration and how the session felt stay on this device",
+            "Fully offline—no account, and no live classes"
+          ],
+          "storeUrl": null
+        },
+        "zh": {
+          "name": "开练环",
+          "nameFull": "开练环：瑜伽跟练与课次库",
+          "tagline": "打开就能练，断网也行",
+          "summary": "在手机上就能开始练瑜伽：有现成课次、体式说明和语音提示，练习记录留在手机里。不用订阅视频课，也不用注册。",
+          "promo": "两步开始练习。离线课次、体式说明和语音提示，都在你的手机上。",
+          "features": [
+            "打开应用，两步就能开始练",
+            "内置十多节课次，带难度和练习重点",
+            "每个体式都有对齐要点说明",
+            "全屏跟练：可以跳过，语音提示在飞行模式里也能用",
+            "练习时长和当时的感受记在这台手机里",
+            "完全离线，没有账号，也没有直播课"
+          ],
+          "storeUrl": null
+        }
+      },
+      "assets": {
+        "icon": null,
+        "screenshots": [
+          {
+            "src": "assets/MatFolio/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/MatFolio/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/MatFolio/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/MatFolio/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/MatFolio/screenshots/05.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/MatFolio/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/MatFolio/privacy.html",
+        "terms": "content/legal/MatFolio/terms.html"
+      }
+    },
+    {
+      "id": "SkyFolio",
+      "slug": "sky-folio",
+      "online": false,
+      "bundleId": "com.luan.skyfolio",
+      "adamId": "6832401760",
+      "accent": "#3EC7C2",
+      "surfaces": {
+        "navy": "#141C2E",
+        "vellum": "#E8E4D8"
+      },
+      "metaphor": "PlanisphereDisc",
+      "category": "Education",
+      "i18n": {
+        "en": {
+          "name": "Star Wheel",
+          "nameFull": "Star Wheel: Identify Stars",
+          "tagline": "Point up, and name what’s in the sky",
+          "summary": "Point your phone at the night sky to identify a bright star or planet, or check what’s visible tonight. The core features work without a network, and without an account.",
+          "promo": "Identify stars offline. Point at the sky to name what you see, and check what’s out tonight.",
+          "features": [
+            "Point the camera at the sky to identify objects; if the camera isn’t available, you can still use the chart",
+            "Constellation charts: 12 familiar northern ones to start, and all 88 can be unlocked",
+            "See the sun, moon, and planets for tonight",
+            "Keep observation notes on this device; you can attach a photo from your library if you want",
+            "If you turn location off, pick a city or enter coordinates yourself",
+            "Core features work fully offline, with no account"
+          ],
+          "storeUrl": null
+        },
+        "zh": {
+          "name": "星轮",
+          "nameFull": "星轮：活动星盘指向认星",
+          "tagline": "抬手认出天上的星星",
+          "summary": "把手机对着夜空，认出那颗亮星或行星；也可以看今晚能看到什么。核心功能不用联网，也不用注册。",
+          "promo": "离线认星。对着夜空就能识别，还能查看今晚能看到什么。",
+          "features": [
+            "用摄像头对着天空识别；如果没有相机权限，也可以看星图",
+            "星座图：先看北天常见的 12 个，全部 88 个星座可以解锁",
+            "查看今晚的太阳、月亮和行星",
+            "观测记录留在这台手机里，需要时可以从相册配一张图",
+            "不想开定位时，可以选城市，或自己输入经纬度",
+            "核心功能完全离线，不用注册"
+          ],
+          "storeUrl": null
+        }
+      },
+      "assets": {
+        "icon": null,
+        "screenshots": [
+          {
+            "src": "assets/SkyFolio/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/SkyFolio/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/SkyFolio/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/SkyFolio/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/SkyFolio/screenshots/05.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/SkyFolio/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/SkyFolio/privacy.html",
+        "terms": "content/legal/SkyFolio/terms.html"
+      }
+    },
+    {
+      "id": "CashBezel",
+      "slug": "cash-bezel",
+      "online": false,
+      "bundleId": "com.luan.cashbezel",
+      "adamId": "6831404124",
+      "accent": "#1E3A8A",
+      "surfaces": {},
+      "metaphor": "TellerWindow",
+      "category": "Finance",
+      "i18n": {
+        "en": {
+          "name": "Cash Bezel",
+          "nameFull": "Cash Bezel: TVM Calculator",
+          "tagline": "Loans, annuities, and cash flows, in your pocket",
+          "summary": "An offline financial calculator for time value of money, loans, annuities, and cash flows. The registers stay in view, and you can also work from guided scenes. Not a ledger, and not a brokerage app.",
+          "promo": "Work out loans, annuities, and cash flows offline. Use the keypad, or start from a scene.",
+          "features": [
+            "The keypad always shows periods, interest, present value, and payment",
+            "Common scenes—loans, annuities, net present value—are filled in on cards",
+            "Edit cash flows and calculate NPV and IRR",
+            "Calculation history stays on this device",
+            "Bookmark the formulas you use often",
+            "Fully offline; no account, and no bank or brokerage connection"
+          ],
+          "storeUrl": null
+        },
+        "zh": {
+          "name": "金算台",
+          "nameFull": "金算台：TVM贷款年金计算",
+          "tagline": "贷款、年金和现金流，随身算",
+          "summary": "一台离线的金融计算器，用来算贷款、年金和现金流。数字就在眼前，也可以按场景一步步算。不是记账软件，也不是炒股软件。",
+          "promo": "离线计算贷款、年金和现金流。可以直接按键，也可以按场景来算。",
+          "features": [
+            "键台上始终能看到期数、利率、现值和还款额",
+            "贷款、年金、净现值等常用场景，按卡片填写即可计算",
+            "可以编辑现金流，计算净现值和内部收益率",
+            "计算记录留在这台手机里，方便回头查看",
+            "常用公式可以加书签",
+            "完全离线，不用注册，也不连接银行或券商"
+          ],
+          "storeUrl": null
+        }
+      },
+      "assets": {
+        "icon": null,
+        "screenshots": [
+          {
+            "src": "assets/CashBezel/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/CashBezel/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/CashBezel/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/CashBezel/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/CashBezel/screenshots/05.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/CashBezel/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/CashBezel/privacy.html",
+        "terms": "content/legal/CashBezel/terms.html"
+      }
+    },
+    {
+      "id": "WeRenew",
+      "slug": "we-renew",
+      "online": true,
+      "bundleId": "com.luan.werenew",
+      "adamId": "6828661041",
+      "accent": "#2C4A6E",
+      "surfaces": {
+        "paper": "#F6F1E7",
+        "ink": "#1F3654"
+      },
+      "metaphor": "RenewRibbon",
+      "category": "Finance",
+      "i18n": {
+        "en": {
+          "name": "WeRenew",
+          "nameFull": "WeRenew",
+          "tagline": "Shared household bill book",
+          "summary": "WeRenew is a shared household ledger for recurring bills and subscriptions — who pays Netflix, when rent hits, and what renews this month.",
+          "promo": "A shared household ledger for recurring bills and subscriptions — who pays, when it renews, and what’s due this month.",
+          "features": [
+            "This Month dashboard: calendar heat + total due before payday surprises",
+            "Bills list with cycle, amount, next charge, and paid-by tags",
+            "Household hub: invite family via iCloud share and split ownership",
+            "Reminder hooks so renewals do not vanish into email clutter",
+            "Lifetime unlock for unlimited bills — no subscription upsell loop"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/werenew/id6828661041"
+        },
+        "zh": {
+          "name": "家订本",
+          "nameFull": "家订本",
+          "tagline": "家庭账单续费日历",
+          "summary": "家订本是家庭共享的订阅与周期账单台账——谁付 Netflix、房租哪天扣、本月还要续哪些。",
+          "promo": "家庭共享的订阅与周期账单台账：谁来付、何时扣、本月还要续哪些。",
+          "features": [
+            "「本月」看板：日历热力 + 应付合计，发薪日前心里有数",
+            "账单列表：周期、金额、下次扣款、付款人标签",
+            "「家庭」页：通过 iCloud 共享邀请家人并分摊归属",
+            "续费提醒，避免埋在邮件里",
+            "一次买断无限账单，无订阅套娃"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/werenew/id6828661041"
+        }
+      },
+      "assets": {
+        "icon": "assets/WeRenew/icon.png",
+        "screenshots": [
+          {
+            "src": "assets/WeRenew/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/WeRenew/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/WeRenew/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/WeRenew/screenshots/02.png"
+      },
+      "legal": {
+        "privacy": "content/legal/WeRenew/privacy.html",
+        "terms": "content/legal/WeRenew/terms.html"
+      },
+      "storeVersion": "1.0"
+    },
+    {
+      "id": "VouchKit",
+      "slug": "vouch-kit",
+      "online": true,
+      "bundleId": "com.luan.vouchkit",
+      "adamId": "6828692687",
+      "accent": "#D9466A",
+      "surfaces": {
+        "paper": "#F5F0E6",
+        "ink": "#152238"
+      },
+      "metaphor": "VouchCase",
+      "category": "Productivity",
+      "i18n": {
+        "en": {
+          "name": "VouchKit",
+          "nameFull": "VouchKit",
+          "tagline": "Cashier-ready gift card wallet",
+          "summary": "VouchKit is a pocket wallet for gift cards, store credit, and paper vouchers — built for people who lose balance screenshots in Photos.",
+          "promo": "Keep gift cards, store credit, and paper vouchers ready for the register — offline, on your phone.",
+          "features": [
+            "Scan or type codes once, then flash a large offline barcode at checkout",
+            "Expiring rail surfaces cards that die within 14 days before they go to waste",
+            "Present mode: a distraction-free full-screen code for cashiers",
+            "Categories + notes stay on-device; iCloud sync is optional",
+            "Lifetime unlock removes card limits — no subscription"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/vouchkit/id6828692687"
+        },
+        "zh": {
+          "name": "券夹",
+          "nameFull": "券夹",
+          "tagline": "结账出示礼品卡本",
+          "summary": "券夹是礼品卡、储值卡与纸质优惠券的随身本，专为不想在相册里翻截图的人设计。",
+          "promo": "礼品卡、储值卡和纸质优惠券放在随身本里，结账时直接出示。",
+          "features": [
+            "扫码或手输卡号，结账时全屏出示离线条码",
+            "「即将到期」列表提前 14 天提醒，避免浪费余额",
+            "「出示」页：给收银员看的干净全屏码，无付费干扰",
+            "分类与备注本机保存，可选 iCloud 同步",
+            "一次买断解除张数限制，无订阅"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/vouchkit/id6828692687"
+        }
+      },
+      "assets": {
+        "icon": "assets/VouchKit/icon.png",
+        "screenshots": [
+          {
+            "src": "assets/VouchKit/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/VouchKit/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/VouchKit/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/VouchKit/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/VouchKit/privacy.html",
+        "terms": "content/legal/VouchKit/terms.html"
+      },
+      "storeVersion": "1.0"
+    },
+    {
+      "id": "InkSeek",
+      "slug": "ink-seek",
+      "online": true,
+      "bundleId": "com.luan.inkseek",
+      "adamId": "6828736340",
+      "accent": "#C45C48",
+      "surfaces": {
+        "paper": "#F7F3EA",
+        "ink": "#1A1A1A"
+      },
+      "metaphor": "InkIndex",
+      "category": "Productivity",
+      "i18n": {
+        "en": {
+          "name": "InkSeek",
+          "nameFull": "InkSeek",
+          "tagline": "Search your handwritten pages",
+          "summary": "InkSeek turns paper notebooks into a searchable archive. Photograph a page, keep the ink look, and find words later without retyping everything.",
+          "promo": "Photograph a notebook page, keep the ink, and search the words later — on your device.",
+          "features": [
+            "Search-first home: type a word, jump to matching pages instantly",
+            "On-device OCR keeps scans private — no cloud transcription required",
+            "Notebook shelves with paper texture; sepia ink theme, not neon chrome",
+            "Export plain text or keep the photo page as the source of truth",
+            "Lifetime unlock for more notebooks — no subscription"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/inkseek/id6828736340"
+        },
+        "zh": {
+          "name": "墨寻",
+          "nameFull": "墨寻",
+          "tagline": "检索你的手写纸页",
+          "summary": "墨寻把纸质笔记本变成可检索档案。拍一页、留住墨迹质感，之后按字词找回，而不必整本重打。",
+          "promo": "拍下纸页、留下墨迹，之后按字词找回——检索在本机完成。",
+          "features": [
+            "搜索优先首页：输入关键词，立刻跳到匹配页",
+            "端侧 OCR，扫描内容默认不上云",
+            "纸质书架与米黄墨色主题，而非霓虹模板皮",
+            "可导出纯文本，也可保留原图为底稿",
+            "一次买断扩展本数，无订阅"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/inkseek/id6828736340"
+        }
+      },
+      "assets": {
+        "icon": "assets/InkSeek/icon.png",
+        "screenshots": [
+          {
+            "src": "assets/InkSeek/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/InkSeek/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/InkSeek/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/InkSeek/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/InkSeek/privacy.html",
+        "terms": "content/legal/InkSeek/terms.html"
+      },
+      "storeVersion": "1.0"
+    },
+    {
+      "id": "PDFSeal",
+      "slug": "pdf-seal",
+      "online": false,
+      "bundleId": "com.luan.pdfseal",
+      "adamId": "6828744737",
+      "accent": "#9B2D3A",
+      "surfaces": {
+        "paper": "#F4EFE6",
+        "ink": "#162B22"
+      },
+      "metaphor": "SealStamp",
+      "category": "Productivity",
+      "i18n": {
+        "en": {
+          "name": "PDFSeal",
+          "nameFull": "PDFSeal",
+          "tagline": "Offline PDF seals & signatures",
+          "summary": "PDFSeal is a vermillion stamp-and-sign kit for contracts and forms you must keep offline.",
+          "promo": "Stamp and sign PDFs offline. Documents stay on your device unless you share them.",
+          "features": [
+            "Library of PDFs with seal and signature overlays placed by hand",
+            "Seals vault: reuse company chops and personal signatures",
+            "Exports log: every stamped file with a timestamp for audit trails",
+            "Works fully offline — documents never leave the device unless you share",
+            "Lifetime unlock for more seals and exports — no subscription"
+          ],
+          "storeUrl": null
+        },
+        "zh": {
+          "name": "印封",
+          "nameFull": "印封",
+          "tagline": "离线 PDF 印章与签名",
+          "summary": "印封是朱砂色的离线合同签章工具，给必须本机处理的 PDF 盖章、签字。",
+          "promo": "离线给 PDF 盖章、签字，除非你主动分享，文件不离开本机。",
+          "features": [
+            "文档库：手工放置印章与签名图层",
+            "印章库：复用公司章与个人签名",
+            "导出记录：每次盖章文件带时间戳，便于留痕",
+            "全程离线，除非你主动分享，文件不离开本机",
+            "一次买断扩展印章和导出次数，无订阅"
+          ],
+          "storeUrl": null
+        }
+      },
+      "assets": {
+        "icon": null,
+        "screenshots": [
+          {
+            "src": "assets/PDFSeal/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/PDFSeal/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/PDFSeal/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/PDFSeal/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/PDFSeal/screenshots/05.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/PDFSeal/screenshots/06.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/PDFSeal/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/PDFSeal/privacy.html",
+        "terms": "content/legal/PDFSeal/terms.html"
+      }
+    },
+    {
+      "id": "ChordLab",
+      "slug": "chord-lab",
+      "online": true,
+      "bundleId": "com.luan.chordlab",
+      "adamId": "6828735662",
+      "accent": "#1A2E28",
+      "surfaces": {
+        "paper": "#F3F0E8",
+        "ink": "#1A2E28"
+      },
+      "metaphor": "FretBench",
+      "category": "Music",
+      "i18n": {
+        "en": {
+          "name": "ChordLab",
+          "nameFull": "ChordLab: Chord Practice",
+          "tagline": "Practice chords, tempo & pitch",
+          "summary": "ChordLab is a side-stage practice room between rehearsals: hear chord qualities, tune up, click a metronome, and send MIDI when you need it.",
+          "promo": "A side-stage practice room: chord ear training, a tuner, and a metronome — offline.",
+          "features": [
+            "Practice bench: chord-quality drills with listening cues",
+            "Built-in metronome with a stage-purple pulse",
+            "Chromatic tuner for a quick check between songs",
+            "Optional MIDI output to other devices",
+            "Lifetime unlock for the full training pack — no subscription"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/chordlab-chord-practice/id6828735662"
+        },
+        "zh": {
+          "name": "和弦室",
+          "nameFull": "和弦室",
+          "tagline": "和弦听辨与节拍校音",
+          "summary": "和弦室是排练间隙的舞台侧练习室：听辨和弦、校音、节拍器打点，需要时再走 MIDI。",
+          "promo": "排练间隙的练习室：听辨和弦、校音、打点，全部可以离线完成。",
+          "features": [
+            "练习台：和弦性质训练与听辨提示",
+            "内置节拍器，舞台紫视觉脉冲",
+            "半音校音，换歌间隙快速对音",
+            "可选 MIDI 输出连接其他设备",
+            "一次买断完整训练包，无订阅"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/chordlab-chord-practice/id6828735662"
+        }
+      },
+      "assets": {
+        "icon": "assets/ChordLab/icon.png",
+        "screenshots": [
+          {
+            "src": "assets/ChordLab/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/ChordLab/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/ChordLab/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/ChordLab/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/ChordLab/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/ChordLab/privacy.html",
+        "terms": "content/legal/ChordLab/terms.html"
+      },
+      "storeVersion": "1.0"
+    },
+    {
+      "id": "CellarKit",
+      "slug": "cellar-kit",
+      "online": false,
+      "bundleId": "com.luan.cellarkit",
+      "adamId": "6829395334",
+      "accent": "#2E3338",
+      "surfaces": {
+        "paper": "#E9E3D8",
+        "ink": "#2E3338"
+      },
+      "metaphor": "WallSlate",
+      "category": "Lifestyle",
+      "i18n": {
+        "en": {
+          "name": "Bin Chalk",
+          "nameFull": "Bin Chalk: Vintage Board",
+          "tagline": "Vintages & drinking windows",
+          "summary": "A chalk board for the bottles you actually own: bin codes, vintages, drinking windows, and tasting words—without drawing a rack of bottles.",
+          "promo": "Write the vintage on the wall, then mark a line for tonight.",
+          "features": [
+            "Bin codes and vintages on a wall slate, not a diamond rack",
+            "Mark tonight’s drinking window with a chalk line",
+            "Keep tasting words with the bottle, without drawing the bottle",
+            "Core cellar notes stay on this iPhone; no account needed",
+            "Works offline"
+          ],
+          "storeUrl": null
+        },
+        "zh": {
+          "name": "窖粉板",
+          "nameFull": "窖粉板：粉板记年与酒款",
+          "tagline": "仓位编号，今夜划线",
+          "summary": "把你真正有的酒款写成粉笔行：仓位编号、年份、适饮窗口，以及不画瓶子的品鉴字。",
+          "promo": "把年份写在墙上，再给今夜划一条线。",
+          "features": [
+            "仓位编号和年份写在粉板上，不是菱格酒架",
+            "给今夜的适饮窗口划一条线",
+            "品鉴字跟着酒款，不画瓶子",
+            "核心记录留在这台 iPhone 里，不用注册",
+            "可以离线使用"
+          ],
+          "storeUrl": null
+        }
+      },
+      "assets": {
+        "icon": null,
+        "screenshots": [
+          {
+            "src": "assets/CellarKit/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/CellarKit/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/CellarKit/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/CellarKit/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/CellarKit/screenshots/05.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/CellarKit/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/CellarKit/privacy.html",
+        "terms": "content/legal/CellarKit/terms.html"
+      }
+    },
+    {
+      "id": "OutfitKit",
+      "slug": "outfit-kit",
+      "online": false,
+      "bundleId": "com.luan.outfitkit",
+      "adamId": "6829395511",
+      "accent": "#B86B5A",
+      "surfaces": {
+        "paper": "#F7F2EA",
+        "ink": "#2A2623"
+      },
+      "metaphor": "HangRail",
+      "category": "Lifestyle",
+      "i18n": {
+        "en": {
+          "name": "Closet Rail",
+          "nameFull": "Closet Rail",
+          "tagline": "Looks · capsules · trip packs",
+          "summary": "Closet Rail is a dressing rail and cork pinboard for your wardrobe — hang garments, pin looks, and pack trips on your device. It is not a social lookbook.",
+          "promo": "Brass dressing rail + cork pinboard — hang garments, pin looks, pack trips on-device.",
+          "features": [
+            "Hang garments on a brass rod and browse a polaroid grid on cork",
+            "Pin outfits as large cork collages, and build capsules without a feed",
+            "Calendar on linen, with tagged luggage slips for trip packs",
+            "Unlock Rail (lifetime) for unlimited items, looks, capsules, and trip packs",
+            "Local-first — no Closet Rail servers; photos stay on device unless you export or share"
+          ],
+          "storeUrl": null
+        },
+        "zh": {
+          "name": "衣轨记",
+          "nameFull": "衣轨记",
+          "tagline": "穿搭 · 胶囊 · 行程打包",
+          "summary": "衣轨记是软陶衣轨、软木钉板式穿搭本：挂衣、钉穿搭、行程打包，全部留在本机。不是社交 Lookbook。",
+          "promo": "黄铜衣轨与软木钉板——挂衣、钉穿搭、行程打包，全部留在本机。",
+          "features": [
+            "衣物挂上黄铜杆，在软木上以拍立得网格浏览",
+            "把造型钉成大软木拼贴，无信息流也能做胶囊衣橱",
+            "亚麻上的日历，行程打包用行李吊牌",
+            "解锁衣轨（一次性）可获无限单品、穿搭、胶囊与行程包",
+            "本地优先，无自建服务器；照片除非自行导出或分享，否则留在本机"
+          ],
+          "storeUrl": null
+        }
+      },
+      "assets": {
+        "icon": null,
+        "screenshots": [
+          {
+            "src": "assets/OutfitKit/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/OutfitKit/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/OutfitKit/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/OutfitKit/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/OutfitKit/screenshots/05.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/OutfitKit/screenshots/06.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/OutfitKit/screenshots/02.png"
+      },
+      "legal": {
+        "privacy": "content/legal/OutfitKit/privacy.html",
+        "terms": "content/legal/OutfitKit/terms.html"
+      }
+    },
+    {
+      "id": "SunShot",
+      "slug": "sun-shot",
+      "online": false,
+      "bundleId": "com.luan.sunshot",
+      "adamId": "6829581867",
+      "accent": "#2F6A38",
+      "surfaces": {
+        "paper": "#E7E0D2",
+        "ink": "#2A2A28"
+      },
+      "metaphor": "ShadowFin",
+      "category": "Photo & Video",
+      "i18n": {
+        "en": {
+          "name": "Gnomon",
+          "nameFull": "Gnomon: Golden Hour Light",
+          "tagline": "Plan shoots by the shadow",
+          "summary": "Gnomon reads sunlight from a rectangular stone and a straight shadow. See today’s shadow at a saved place, then plan a shoot window and line up a trip.",
+          "promo": "A stone plate and a straight shadow. Read today’s light, then plan the shoot from the length of that line.",
+          "features": [
+            "Read today’s shadow at a place you already saved",
+            "Plan a shoot window from the length of that line",
+            "Line up a trip on the board",
+            "Core places and plans stay on this iPhone; no account needed",
+            "Works offline—not a planisphere, and it does not identify constellations"
+          ],
+          "storeUrl": null
+        },
+        "zh": {
+          "name": "晷针",
+          "nameFull": "晷针：日照与黄金时刻",
+          "tagline": "按影长规划拍摄窗口",
+          "summary": "晷针从一块矩形石盘和一道直影来读日照。先看已存地点今天的影长，再规划拍摄窗口，把行程排在板上。",
+          "promo": "一块石盘，一道直影。先看今天的日照，再按影长规划拍摄。",
+          "features": [
+            "先看已存地点今天的影长",
+            "按影长规划拍摄窗口",
+            "把行程排在板上",
+            "核心地点和规划留在这台 iPhone 里，不用注册",
+            "离线可用——不是活动星盘，也不认星座"
+          ],
+          "storeUrl": null
+        }
+      },
+      "assets": {
+        "icon": null,
+        "screenshots": [
+          {
+            "src": "assets/SunShot/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/SunShot/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/SunShot/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/SunShot/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/SunShot/screenshots/05.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/SunShot/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/SunShot/privacy.html",
+        "terms": "content/legal/SunShot/terms.html"
+      }
+    },
+    {
+      "id": "TapeKit",
+      "slug": "tape-kit",
+      "online": false,
+      "bundleId": "com.luan.tapekit",
+      "adamId": "6829581445",
+      "accent": "#6A5A48",
+      "surfaces": {
+        "paper": "#E8E4DC",
+        "ink": "#2A2628"
+      },
+      "metaphor": "BoothWedge",
+      "category": "Productivity",
+      "i18n": {
+        "en": {
+          "name": "Voice Booth",
+          "nameFull": "Voice Booth: Audio Recorder",
+          "tagline": "Takes, bookmarks & folders",
+          "summary": "Record inside the booth, bookmark a take, and search the on-device transcript later. Folders stay under the lintel. Nothing is sent out to be transcribed in the cloud.",
+          "promo": "Record inside the booth. Bookmark a take, then search the transcript that stayed on this iPhone.",
+          "features": [
+            "Start a recording in the booth",
+            "Bookmark a take and search the on-device transcript",
+            "Keep folders under the lintel",
+            "Nothing is sent out to be transcribed in the cloud",
+            "Works offline; no account needed"
+          ],
+          "storeUrl": null
+        },
+        "zh": {
+          "name": "收音亭",
+          "nameFull": "收音亭：录音与场次整理",
+          "tagline": "进亭开录，转写可检索",
+          "summary": "进亭开录，在场次上打下书签，之后按本机转写查找。文件夹就在门楣下。不会把声音送到云上转写。",
+          "promo": "在亭里开录。给场次打下书签，再按留在这台 iPhone 里的转写查找。",
+          "features": [
+            "进亭开录",
+            "给场次打下书签，按本机转写查找",
+            "文件夹留在门楣下",
+            "不会把声音送到云上转写",
+            "可以离线使用，不用注册"
+          ],
+          "storeUrl": null
+        }
+      },
+      "assets": {
+        "icon": null,
+        "screenshots": [
+          {
+            "src": "assets/TapeKit/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/TapeKit/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/TapeKit/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/TapeKit/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/TapeKit/screenshots/05.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/TapeKit/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/TapeKit/privacy.html",
+        "terms": "content/legal/TapeKit/terms.html"
+      }
+    },
+    {
+      "id": "FlashDeck",
+      "slug": "flash-deck",
+      "online": false,
+      "bundleId": "com.luan.flashdeck",
+      "adamId": "6829580953",
+      "accent": "#1F1C1A",
+      "surfaces": {
+        "paper": "#F1EBE0",
+        "ink": "#1F1C1A"
+      },
+      "metaphor": "CompositorCase",
+      "category": "Education",
+      "i18n": {
+        "en": {
+          "name": "Type Case",
+          "nameFull": "Type Case: Study Cards",
+          "tagline": "Sorts, proofs & missed cards",
+          "summary": "A case of sorts, a stick for study, a proof strip for the week, and a return slot for missed type. Core sorts and cards stay on this iPhone.",
+          "promo": "Cards sit in a type case. Set a sort, drill on the stick, and keep the week on a proof strip.",
+          "features": [
+            "Set cards into sorts in a type case",
+            "Drill on the stick and keep a proof strip for the week",
+            "Return missed type to a slot",
+            "Core sorts and cards stay on this iPhone; no account needed",
+            "Works offline"
+          ],
+          "storeUrl": null
+        },
+        "zh": {
+          "name": "活字盘",
+          "nameFull": "活字盘：排字校样与错字",
+          "tagline": "校样日程，错字可回",
+          "summary": "一盘字格、一根排字棍、一条校样，以及退回的错字。核心字格和卡片留在这台 iPhone 里。",
+          "promo": "卡片排在字盘里。摆好字格，在排字棍上背，再写在校样条上。",
+          "features": [
+            "把卡片排进字格",
+            "在排字棍上背，把日程写在校样条上",
+            "错字可以退回再看",
+            "核心字格和卡片留在这台 iPhone 里，不用注册",
+            "可以离线使用"
+          ],
+          "storeUrl": null
+        }
+      },
+      "assets": {
+        "icon": null,
+        "screenshots": [
+          {
+            "src": "assets/FlashDeck/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/FlashDeck/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/FlashDeck/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/FlashDeck/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/FlashDeck/screenshots/05.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/FlashDeck/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/FlashDeck/privacy.html",
+        "terms": "content/legal/FlashDeck/terms.html"
+      }
+    },
+    {
+      "id": "RestKit",
+      "slug": "rest-kit",
+      "online": false,
+      "bundleId": "com.luan.restkit",
+      "adamId": "6830031710",
+      "accent": "#1B1433",
+      "surfaces": {
+        "paper": "#F2F0EA",
+        "ink": "#1B1433"
+      },
+      "metaphor": "RestQuilt",
+      "category": "Health & Fitness",
+      "i18n": {
+        "en": {
+          "name": "Sleep Nest Journal",
+          "nameFull": "Sleep Nest Journal",
+          "tagline": "Wake window · night ritual",
+          "summary": "Sleep Nest is a calm wake-window journal for the night you are in — set a wake band, walk a short wind-down ritual, and keep nights on your device. It is not a medical sleep clinic, and not another multi-ring score farm.",
+          "promo": "Moonlit wake window — plan tomorrow’s band, walk a wind-down ritual, keep nights on-device.",
+          "features": [
+            "Set a wake band (earliest → target → latest) and walk a short wind-down ritual",
+            "Lights-out with optional ambients; last-night rest as a lamp-gold score disc",
+            "Vertical night strips and a week ribbon to notice patterns",
+            "On-device hub: optional Apple Health (read-only sleep analysis), goals, rituals, widgets",
+            "Unlock Nest (one-time) for unlimited history, custom rituals, CSV / weekly PDF, and the medium widget",
+            "Local-first — no Sleep Nest servers; wellness journal only, not medical advice"
+          ],
+          "storeUrl": null
+        },
+        "zh": {
+          "name": "醒窗记",
+          "nameFull": "醒窗记",
+          "tagline": "醒窗 · 夜仪",
+          "summary": "醒窗记是面向「今晚」的醒窗日记：设定起床时间带，走完短睡前仪式，夜间记录留在本机。它不是医疗睡眠诊所，也不是多层圆环打分工具。",
+          "promo": "月下醒窗——规划明日起床带，走完睡前仪式，夜间记录留在本机。",
+          "features": [
+            "设定起床时间带（最早→目标→最晚），走完短睡前仪式",
+            "可选环境音后熄灯；昨夜休息以灯金分值圆呈现",
+            "纵向夜条与周丝带，帮你看见节奏",
+            "本机设置中心：可选只读健康睡眠分析、目标、仪式与小组件",
+            "解锁巢（一次性）可获得无限夜间历史、自定义仪式、CSV / 周报与中号小组件",
+            "本地优先，无自建服务器；仅供健康日记，不构成医疗建议"
+          ],
+          "storeUrl": null
+        }
+      },
+      "assets": {
+        "icon": null,
+        "screenshots": [
+          {
+            "src": "assets/RestKit/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/RestKit/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/RestKit/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/RestKit/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/RestKit/screenshots/05.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/RestKit/screenshots/06.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/RestKit/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/RestKit/privacy.html",
+        "terms": "content/legal/RestKit/terms.html"
+      }
+    },
+    {
+      "id": "PairingCups",
+      "slug": "pairing-cups",
+      "online": false,
+      "bundleId": "com.luan.pairingcups",
+      "adamId": "6838540660",
+      "accent": "#1E6E7C",
+      "surfaces": {
+        "porcelain": "#F3F5F6",
+        "zinc": "#8E959C",
+        "ink": "#2A3038"
+      },
+      "metaphor": "PairingSaucer",
+      "category": "Food & Drink",
+      "i18n": {
+        "en": {
+          "name": "Pairing Cups",
+          "nameFull": "Pairing Cups",
+          "tagline": "Two cups side by side, so you can brew it again",
+          "summary": "An offline brew comparison instrument. Pin your best cup on the left, and change only the next one on the right — dose, grind, temperature, time, and taste on the same dials.",
+          "promo": "Two cups side by side. Pin the best brew, and change only the next one.",
+          "features": [
+            "The home screen is a two-cup comparison deck, not a brew diary list",
+            "Dose, grind, temperature, time, and taste stay visible together",
+            "Pin a best cup as the reference, and log the next brew on the other side",
+            "Works fully offline; your notes stay on this device",
+            "A one-time Pairing Saucer unlock, with no subscription"
+          ],
+          "storeUrl": null
+        },
+        "zh": {
+          "name": "对照盏",
+          "nameFull": "对照盏",
+          "tagline": "两盏并排，对照这一杯和上一杯",
+          "summary": "离线冲煮对照仪。把最好的一杯钉在左边，右边只改下一次：粉量、研磨、水温、时间、风味都在同一组旋钮上对照。",
+          "promo": "两盏并排。把最好的一杯钉住，右边只改下一次。",
+          "features": [
+            "根页是双杯对照台，不是冲煮日记列表",
+            "粉量、研磨、水温、时间、风味同屏可见、可对照",
+            "把最好的一杯钉成基准盏，新冲只打在对侧",
+            "完全离线，记录留在这台设备上",
+            "内购「并排盏托」一次买断，无订阅"
+          ],
+          "storeUrl": null
+        }
+      },
+      "assets": {
+        "icon": "assets/PairingCups/icon.png",
+        "screenshots": [
+          {
+            "src": "assets/PairingCups/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/PairingCups/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/PairingCups/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/PairingCups/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/PairingCups/privacy.html",
+        "terms": "content/legal/PairingCups/terms.html"
+      }
+    },
+    {
+      "id": "TrailKit",
+      "slug": "trail-kit",
+      "online": false,
+      "bundleId": "com.luan.trailkit",
+      "adamId": "6830031734",
+      "accent": "#C24E2F",
+      "surfaces": {
+        "paper": "#EDE8DC",
+        "ink": "#162820"
+      },
+      "metaphor": "CaseRail",
+      "category": "Navigation",
+      "i18n": {
+        "en": {
+          "name": "Ridge Log",
+          "nameFull": "Ridge Log: Trail Journal",
+          "tagline": "Routes · Watch go · stories",
+          "summary": "Ridge Log is a watch-forward ridge and topo trail journal — a map-case field desk for planning routes, starting a Watch-ready outing, and keeping stories on your device.",
+          "promo": "Forest map-case trail journal — plan Routes, Watch-ready Go, topo Stories on-device.",
+          "features": [
+            "Build routes with waypoints on a topo-cream desk, with a left ridge index for long lists",
+            "Start outdoor sessions with phone GPS; Watch companion pages stay ready when paired",
+            "Filmstrip chapters and offline map packs live beside the case rail; export GPX when you need it",
+            "Unlock Trail Permit (lifetime) for unlimited routes, packs, Watch pages, and stories",
+            "Local-first — no Ridge Log servers; location is used only for planning and recording activities you start"
+          ],
+          "storeUrl": null
+        },
+        "zh": {
+          "name": "岭径志",
+          "nameFull": "岭径志",
+          "tagline": "路线 · 手表开走 · 故事",
+          "summary": "岭径志是面向手表开走的脊线、等高线山径手账：在图匣里规划路线、开走记录，并把故事留在本机。",
+          "promo": "森林图匣山径手账——规划路线、手表开走、等高线故事留在本机。",
+          "features": [
+            "在米白等高线桌面上用航点建路线，左侧脊线索引便于长列表浏览",
+            "用手机 GPS 开始户外记录；配对后手表同伴页随时就绪",
+            "胶片章节与离线地图包与匣轨同屏，需要时导出 GPX",
+            "解锁 Trail Permit（一次性）可获无限路线、图包、手表页与故事",
+            "本地优先，无自建服务器；定位仅用于你主动规划与记录"
+          ],
+          "storeUrl": null
+        }
+      },
+      "assets": {
+        "icon": null,
+        "screenshots": [
+          {
+            "src": "assets/TrailKit/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/TrailKit/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/TrailKit/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/TrailKit/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/TrailKit/screenshots/05.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/TrailKit/screenshots/03.png"
+      },
+      "legal": {
+        "privacy": "content/legal/TrailKit/privacy.html",
+        "terms": "content/legal/TrailKit/terms.html"
+      }
+    },
+    {
+      "id": "NightRail",
+      "slug": "night-rail",
+      "online": true,
+      "bundleId": "com.luan.nightrail",
+      "adamId": "6831071444",
+      "accent": "#8B7CF7",
+      "surfaces": {
+        "paper": "#F3F5F8",
+        "ink": "#0C1018"
+      },
+      "metaphor": "RailPlate",
+      "category": "Photo & Video",
+      "i18n": {
+        "en": {
+          "name": "Night Rail",
+          "nameFull": "Night Rail: Long Exposure",
+          "tagline": "Long exposure · night journal",
+          "summary": "Night Rail is an on-device long-exposure capture instrument for star trails, traffic light trails, silky water, fireworks, and night city glow—with a session journal that remembers the shoot.",
+          "promo": "A night-capture instrument with scene presets, level assist, and a session ledger—before/after exports stay on device.",
+          "features": [
+            "Capture modes: Long Exposure, Light Trails, Star Trails, and Time-lapse (still → video)",
+            "Scene preset cards with recommended duration and blend tips",
+            "Tripod level assist (pitch/roll) and sticky session settings",
+            "Live accumulate preview while exposing",
+            "Session journal with notes, parameter chips, and before/after compare export",
+            "Fully offline — no account, no custom server, no ads"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/night-rail-long-exposure/id6831071444"
+        },
+        "zh": {
+          "name": "夜轨记",
+          "nameFull": "夜轨记",
+          "tagline": "长曝光 · 夜拍手账",
+          "summary": "夜轨记是一款本机长曝光拍摄工具，面向星轨、车流光轨、水流柔化、烟花与城市夜色，并用手账记住每一次夜拍。",
+          "promo": "夜拍仪器感工具：场景预设、水平辅助与拍摄手账，前后对照导出留在本机。",
+          "features": [
+            "拍摄模式：长曝光、光轨、星轨、延时（静帧成片）",
+            "场景预设卡片，含建议时长与叠加提示",
+            "三脚架水平辅助（俯仰/横滚）与会话粘性参数",
+            "曝光中实时累积预览",
+            "手账记录备注、参数芯片与前后对照导出",
+            "完全离线——无账号、无自建服务器、无广告"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/night-rail-long-exposure/id6831071444"
+        }
+      },
+      "assets": {
+        "icon": "assets/NightRail/icon.png",
+        "screenshots": [
+          {
+            "src": "assets/NightRail/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/NightRail/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/NightRail/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/NightRail/screenshots/05.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/NightRail/screenshots/06.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/NightRail/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/NightRail/screenshots/02.png"
+      },
+      "legal": {
+        "privacy": "content/legal/NightRail/privacy.html",
+        "terms": "content/legal/NightRail/terms.html"
+      },
+      "storeVersion": "1.0"
+    },
+    {
+      "id": "Stopwell",
+      "slug": "stopwell",
+      "online": false,
+      "bundleId": "com.luan.stopwell",
+      "adamId": "6830601619",
+      "accent": "#E07040",
+      "surfaces": {
+        "paper": "#F2F0EA",
+        "ink": "#14161A"
+      },
+      "metaphor": "DomeRail",
+      "category": "Photo & Video",
+      "i18n": {
+        "en": {
+          "name": "Stopwell",
+          "nameFull": "Stopwell",
+          "tagline": "Zone-stop exposure ledger",
+          "summary": "Stopwell is an offline zone-stop exposure ledger for photographers. Meter with slotted plates, place tones on a Zone ladder, save scene / film / gear recipes, and keep a shot log.",
+          "promo": "Meter with slotted plates, place tones on a Zone ladder, save scene recipes—offline.",
+          "features": [
+            "Meter with slotted plates and place tones on a Zone ladder",
+            "Save scene, film, and gear recipes, and keep a shot log",
+            "Tab bar keeps Meter, Sessions, Recipes, and Kit one tap away",
+            "Free tier covers core metering and a few sessions",
+            "Full Plate Set is a one-time unlock for an unlimited library, PDF export, and advanced tools",
+            "No account, no ads, no custom server — readings stay on your device"
+          ],
+          "storeUrl": null
+        },
+        "zh": {
+          "name": "停档井",
+          "nameFull": "停档井",
+          "tagline": "分区测光手账",
+          "summary": "停档井是离线分区测光手账。在档片匣里测光，把影调落在分区档梯，保存场景、胶片和器材配方，并留下曝光日志。",
+          "promo": "在档片匣里测光，分区档梯落影调，离线保存场景配方。",
+          "features": [
+            "在档片匣里测光，把影调落在分区档梯",
+            "保存场景、胶片、器材配方，并沉淀曝光日志",
+            "底栏切换测光、场次、配方、匣具",
+            "免费档保留核心测光与少量场次",
+            "「全套档片」一次性买断，解锁无限库、PDF 导出与进阶工具",
+            "无账号、无广告、无自建服务器；读数留在你的设备"
+          ],
+          "storeUrl": null
+        }
+      },
+      "assets": {
+        "icon": null,
+        "screenshots": [
+          {
+            "src": "assets/Stopwell/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/Stopwell/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/Stopwell/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/Stopwell/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/Stopwell/screenshots/05.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/Stopwell/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/Stopwell/privacy.html",
+        "terms": "content/legal/Stopwell/terms.html"
+      }
+    },
+    {
+      "id": "SafeSharePhoto",
+      "slug": "safe-share-photo",
+      "online": true,
+      "bundleId": "com.luan.safesharephoto",
+      "adamId": "6768552126",
+      "accent": "#1F8A7A",
+      "surfaces": {
+        "paper": "#F7F9FA",
+        "ink": "#1A2229"
+      },
+      "metaphor": "FrostSeal",
+      "category": "Photo & Video",
+      "i18n": {
+        "en": {
+          "name": "SafeShare",
+          "nameFull": "SafeShare: Redact Photos",
+          "tagline": "On-device photo redaction",
+          "summary": "SafeShare Photo (安心发图) helps you review and redact sensitive information before posting or sending photos — fully on device.",
+          "promo": "FrostSeal: redact faces, text & plates on-device, then confirm the export checklist before you share.",
+          "features": [
+            "SealStrip tool rail for faces, text, plates, and manual regions",
+            "Dark glass stage with pixelate, blur, and blackout styles",
+            "Brush, undo/resize, and one-tap redact-by-type",
+            "Multilingual sensitive-text detection",
+            "Export privacy checklist before you share",
+            "Drafts and templates for common social / chat screenshots"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/safeshare-redact-photos/id6768552126"
+        },
+        "zh": {
+          "name": "安心发图",
+          "nameFull": "安心发图：照片隐私打码",
+          "tagline": "本地照片打码与导出前隐私核对",
+          "summary": "安心发图（SafeShare Photo）帮你在发帖或发送照片前，在本机检查并遮挡敏感信息。",
+          "promo": "雾封条：本机遮挡人脸、文字与车牌，导出前再核对隐私清单再分享。",
+          "features": [
+            "封条工具条：人脸、文字、车牌与手动框选",
+            "暗色玻璃舞台，支持马赛克、模糊、黑条",
+            "画笔、撤销/调整大小、按类型一键打码",
+            "多语言敏感文字检测",
+            "导出前隐私核对清单",
+            "社交/聊天截图草稿与模板"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/safeshare-redact-photos/id6768552126"
+        }
+      },
+      "assets": {
+        "icon": "assets/SafeSharePhoto/icon.png",
+        "screenshots": [
+          {
+            "src": "assets/SafeSharePhoto/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/SafeSharePhoto/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/SafeSharePhoto/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/SafeSharePhoto/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/SafeSharePhoto/screenshots/05.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/SafeSharePhoto/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/SafeSharePhoto/privacy.html",
+        "terms": "content/legal/SafeSharePhoto/terms.html"
+      },
+      "storeVersion": "1.3"
+    },
+    {
+      "id": "Intervals",
+      "slug": "go-marks",
+      "online": false,
+      "bundleId": "com.lishagan.hiittimer",
+      "adamId": "6780736218",
+      "accent": "#2F5FBF",
+      "surfaces": {
+        "paper": "#E6E9EF",
+        "smoke": "#AEB6C0",
+        "ink": "#1B2026"
+      },
+      "metaphor": "ZoneSleeve",
+      "category": "Sports",
+      "i18n": {
+        "en": {
+          "name": "Go Marks",
+          "nameFull": "Go Marks: Relay Takeover Map",
+          "tagline": "Go-marks and zone calls",
+          "summary": "Go Marks is a relay takeover-zone mark book. The main screen is a plan of the zone: end triangles, foot ticks, and a moveable strip of white tape. After a trial, the verdict stays on this card. It is not a timer, and it is not a training log.",
+          "promo": "Slip a zone card into the sleeve. Move the white tape by a foot. The verdict stays on this card.",
+          "features": [
+            "Slip a zone card into the sleeve",
+            "Place the white tape, then see if this mark is early, legal, or out",
+            "Keep this mark, or move it back one foot along the ticks",
+            "A one-time Mark Sleeve unlocks unlimited zone cards, foot ticks, and a this-mark verdict",
+            "Zone cards stay on this iPhone; no account needed"
+          ],
+          "storeUrl": null
+        },
+        "zh": {
+          "name": "换棒记",
+          "nameFull": "换棒记：交接区图标记",
+          "tagline": "起动标记，区内判定",
+          "summary": "换棒记是接力交接区的区图标记手账。主屏是夹套里的区图：区端三角、英尺刻齿，以及可挪的白胶布。判定写在当次这张区图上，不是计时器，也不是训练成绩单。",
+          "promo": "把区图装进夹套。白胶布沿英尺刻齿挪一脚，判定留在这一张上。",
+          "features": [
+            "把区图装进夹套",
+            "贴上白胶布起动标记，再看这一次是提前、区内合法，还是出区",
+            "可以留在此标记，也可以沿刻齿向后一英尺",
+            "一次买断「标记夹」，可解锁不限区图、英尺刻齿，以及留在当次的判定",
+            "区图只留在这台 iPhone 里，不用注册"
+          ],
+          "storeUrl": null
+        }
+      },
+      "assets": {
+        "icon": null,
+        "screenshots": [
+          {
+            "src": "assets/Intervals/screenshots/01.png",
+            "caption": {
+              "en": "The zone card and white-tape mark",
+              "zh": "夹套里的区图与白胶布标记"
+            }
+          },
+          {
+            "src": "assets/Intervals/screenshots/02.png",
+            "caption": {
+              "en": "This mark is legal in the zone",
+              "zh": "区内合法"
+            }
+          },
+          {
+            "src": "assets/Intervals/screenshots/03.png",
+            "caption": {
+              "en": "No zone card yet. Slip a zone card in.",
+              "zh": "还没有区图。先装进一张交接区图。"
+            }
+          },
+          {
+            "src": "assets/Intervals/screenshots/04.png",
+            "caption": {
+              "en": "Mark Sleeve — one-time purchase",
+              "zh": "标记夹 · 一次买断"
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/Intervals/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/Intervals/privacy.html",
+        "terms": "content/legal/Intervals/terms.html"
+      }
+    },
+    {
+      "id": "Sage",
+      "slug": "sage",
+      "online": true,
+      "bundleId": "com.luanlzsn.OnDeviceAI",
+      "adamId": "6773972892",
+      "accent": "#6C5CE7",
+      "surfaces": {
+        "paper": "#F7F5FB",
+        "ink": "#2A2540"
+      },
+      "metaphor": "VioletSwitch",
+      "category": "Productivity",
+      "i18n": {
+        "en": {
+          "name": "Sage",
+          "nameFull": "Sage: Offline AI Chat & Tools",
+          "tagline": "Offline LLM · Chat · Translate",
+          "summary": "Sage is an AI assistant that runs entirely on your iPhone. All processing — chat generation, image understanding, speech recognition, text recognition — happens locally on your device. Nothing is ever sent to any server.",
+          "promo": "A private AI that runs on your iPhone: chat, translate, cut out subjects, transcribe meetings and read handwriting. Fully offline — no account, no cloud, no tracking.",
+          "features": [
+            "Fully offline: works in airplane mode",
+            "Zero tracking: no third-party analytics, advertising, or tracking SDKs",
+            "No subscriptions: one-time in-app purchase unlocks every pro feature",
+            "Fully transparent: models are downloaded from public sources like Hugging Face",
+            "8 dedicated templates: free chat, translator, writing polish, code review, email draft, weekly report, tutor, brainstorm",
+            "Image understanding (vision model required)"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/sage-offline-ai-chat-tools/id6773972892"
+        },
+        "zh": {
+          "name": "Sage离线AI",
+          "nameFull": "Sage离线AI：本地聊天翻译抠图",
+          "tagline": "离线聊天·翻译·抠图·转写",
+          "summary": "Sage 是一个完全在你的 iPhone 上运行的 AI 助手。所有处理 —— 对话生成、图像理解、语音识别、文字识别 —— 都在你的设备本地完成，不会向任何服务器发送任何内容。",
+          "promo": "完全离线的 iPhone AI 助手：聊天、翻译、抠图、会议转写、手写识别，全程在本机完成。不联网、不上传，飞行模式也能用。",
+          "features": [
+            "完全离线：飞行模式下照常工作",
+            "零追踪：不集成任何第三方分析、广告或追踪 SDK",
+            "零订阅：一次内购解锁所有高级功能，没有月费",
+            "完全透明：模型从 Hugging Face 等公开来源下载，可自由替换",
+            "内置模板 + 可自定义 Prompt：自由聊天、翻译、写作润色、代码 review、邮件起草、周报、答疑、头脑风暴，并可自行增删改",
+            "支持图片理解（需视觉模型）"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/sage-offline-ai-chat-tools/id6773972892"
+        }
+      },
+      "assets": {
+        "icon": "assets/Sage/icon.png",
+        "screenshots": [
+          {
+            "src": "assets/Sage/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/Sage/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/Sage/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/Sage/screenshots/05.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/Sage/screenshots/06.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/Sage/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/Sage/screenshots/02.png"
+      },
+      "legal": {
+        "privacy": "content/legal/Sage/privacy.html",
+        "terms": "content/legal/Sage/terms.html"
+      },
+      "storeVersion": "1.4"
+    },
+    {
+      "id": "Playku",
+      "slug": "playku",
+      "online": true,
+      "bundleId": "com.luanlzsn.tottle",
+      "adamId": "6787811752",
+      "accent": "#E8886A",
+      "surfaces": {
+        "paper": "#FBF7F0",
+        "ink": "#2A2623"
+      },
+      "metaphor": "PlayCards",
+      "category": "Lifestyle",
+      "i18n": {
+        "en": {
+          "name": "Playku",
+          "nameFull": "Playku: Toddler Play Ideas",
+          "tagline": "Screen-Free Play by Age",
+          "summary": "What should I play with my little one today?",
+          "promo": "80+ off-screen activities to do with your toddler — picked by month of age, ready in minutes with things you already have at home.",
+          "features": [
+            "Buy once, keep forever — never a subscription",
+            "Works 100% offline — no account, no sign-in",
+            "No ads, no tracking, no data collection",
+            "Every activity is quick, low-prep and screen-free"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/playku-toddler-play-ideas/id6787811752"
+        },
+        "zh": {
+          "name": "玩龄亲子游戏",
+          "nameFull": "玩龄亲子游戏：1-3岁陪玩",
+          "tagline": "无屏幕陪玩·按月龄12–36月",
+          "summary": "今天陪宝宝玩点什么？",
+          "promo": "80多个无屏幕亲子活动，按宝宝月龄推荐。用家里现成的东西，几分钟就能开始。",
+          "features": [
+            "一次买断，永久使用 —— 绝无订阅、无月费",
+            "100% 离线可用 —— 无需注册、无需登录、没有网也能打开",
+            "无广告、无追踪、不收集任何数据",
+            "每个活动都省事、快速、真正无屏幕",
+            "材料来自家里，不必再囤一堆新玩具",
+            "适合月龄与发展目标"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/playku-toddler-play-ideas/id6787811752"
+        }
+      },
+      "assets": {
+        "icon": "assets/Playku/icon.png",
+        "screenshots": [
+          {
+            "src": "assets/Playku/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/Playku/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/Playku/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/Playku/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/Playku/screenshots/05.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/Playku/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/Playku/privacy.html",
+        "terms": "content/legal/Playku/terms.html"
+      },
+      "storeVersion": "1.2"
+    },
+    {
+      "id": "SubscriptionLedger",
+      "slug": "subledger",
+      "online": true,
+      "bundleId": "com.luan.subscriptionledger",
+      "adamId": "6768160612",
+      "accent": "#3A4A5C",
+      "surfaces": {
+        "paper": "#F6F1E7",
+        "ink": "#1E2A38"
+      },
+      "metaphor": "BillLedger",
+      "category": "Finance",
+      "i18n": {
+        "en": {
+          "name": "SubLedger",
+          "nameFull": "SubLedger: Bill & Renewal Log",
+          "tagline": "Track Subscriptions & Spending",
+          "summary": "Sub Ledger helps you keep every recurring payment clear.",
+          "promo": "Track subscriptions, see monthly spend, and get local renewal reminders without creating another subscription.",
+          "features": [
+            "Track subscriptions in one place",
+            "Monthly and annual spending overview",
+            "Local renewal reminders",
+            "Weekly, monthly, quarterly, half-yearly, yearly, and custom cycles",
+            "Common currency selection: CNY, USD, EUR, GBP, JPY, HKD, TWD, SGD, CAD, AUD",
+            "Category and payment method breakdowns"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/subledger-bill-renewal-log/id6768160612"
+        },
+        "zh": {
+          "name": "订阅小账本",
+          "nameFull": "订阅小账本：自动续费管理",
+          "tagline": "会员扣费提醒·每月支出统计",
+          "summary": "你是否经常忘记取消自动续费？ 你是否不知道每个月到底花了多少钱在各种会员服务上？",
+          "promo": "记录所有订阅与自动续费，扣费前本地提醒，每月花费一目了然。数据只存在本机，不登录不上传。",
+          "features": [
+            "记录所有订阅服务",
+            "查看每月和每年订阅支出",
+            "扣费前本地提醒",
+            "支持每周、每月、每季度、每半年、每年和自定义周期",
+            "支持常见货币选择：CNY、USD、EUR、GBP、JPY、HKD、TWD、SGD、CAD、AUD",
+            "按分类统计订阅成本"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/subledger-bill-renewal-log/id6768160612"
+        }
+      },
+      "assets": {
+        "icon": "assets/SubscriptionLedger/icon.png",
+        "screenshots": [
+          {
+            "src": "assets/SubscriptionLedger/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/SubscriptionLedger/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/SubscriptionLedger/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/SubscriptionLedger/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/SubscriptionLedger/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/SubscriptionLedger/privacy.html",
+        "terms": "content/legal/SubscriptionLedger/terms.html"
+      },
+      "storeVersion": "1.1"
+    },
+    {
+      "id": "Pettrove",
+      "slug": "pettrove",
+      "online": true,
+      "bundleId": "com.lishagan.petlog",
+      "adamId": "6781534913",
+      "accent": "#EF8E54",
+      "surfaces": {
+        "paper": "#FBF3E8",
+        "ink": "#3A2E26"
+      },
+      "metaphor": "PetJournal",
+      "category": "Lifestyle",
+      "i18n": {
+        "en": {
+          "name": "Pettrove",
+          "nameFull": "Pettrove: Pet Health Journal",
+          "tagline": "Vaccine, Weight & Vet Records",
+          "summary": "Pettrove is a local-first pet health journal that keeps every important moment with your furry friend safely on your own device.",
+          "promo": "A health journal for every furry friend — care reminders, weight trends, medical records and expenses. Fully offline, with optional iCloud sync and family sharing.",
+          "features": [
+            "Pet Profiles — species, breed, birthday, gender, neuter status and avatar",
+            "Care Reminders — repeatable reminders for vaccines, deworming and medication, with a local notification on the due date",
+            "Weight Trends — track weight over time and share clear charts with your vet",
+            "Medical Records — visits, symptoms, diagnoses and notes, with attached photos",
+            "Expense Tracking — food, medical and supply costs, summarized by month and category",
+            "Health Report — export a PDF report for vet visits or backup"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/pettrove-pet-health-journal/id6781534913"
+        },
+        "zh": {
+          "name": "宠记",
+          "nameFull": "宠记",
+          "tagline": "离线宠物健康记录本",
+          "summary": "宠记是一款本地优先的宠物健康记录 App,把你和毛孩子的每一个重要时刻都安心地存在你自己的设备里。",
+          "promo": "疫苗驱虫体重病历开销一处管理，到期本地提醒。数据存本机，可选 iCloud 同步，家人可共同记录。",
+          "features": [
+            "宝贝档案 —— 物种、品种、生日、性别、绝育情况与头像",
+            "护理提醒 —— 疫苗、驱虫、用药等可重复提醒,到期当天本地通知",
+            "体重曲线 —— 定期记录体重,变化一目了然,看诊时给兽医参考",
+            "病历档案 —— 就诊、症状、诊断与医嘱,可附照片",
+            "开销记账 —— 食品、医疗、用品花销,自动按月、按分类统计",
+            "健康报告 —— 一键导出 PDF,看诊或备份都方便"
+          ],
+          "storeUrl": "https://apps.apple.com/us/app/pettrove-pet-health-journal/id6781534913"
+        }
+      },
+      "assets": {
+        "icon": "assets/Pettrove/icon.png",
+        "screenshots": [
+          {
+            "src": "assets/Pettrove/screenshots/01.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/Pettrove/screenshots/02.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/Pettrove/screenshots/03.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/Pettrove/screenshots/04.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          },
+          {
+            "src": "assets/Pettrove/screenshots/05.png",
+            "caption": {
+              "en": "",
+              "zh": ""
+            }
+          }
+        ],
+        "header": null,
+        "cover": "assets/Pettrove/screenshots/01.png"
+      },
+      "legal": {
+        "privacy": "content/legal/Pettrove/privacy.html",
+        "terms": "content/legal/Pettrove/terms.html"
+      },
+      "storeVersion": "1.1"
+    }
+  ]
+}
