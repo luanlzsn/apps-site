@@ -998,7 +998,7 @@
     {
       "id": "OutfitKit",
       "slug": "outfit-kit",
-      "online": false,
+      "online": true,
       "bundleId": "com.luan.outfitkit",
       "adamId": "6829395511",
       "accent": "#B86B5A",
@@ -1474,7 +1474,7 @@
     {
       "id": "PairingCups",
       "slug": "pairing-cups",
-      "online": false,
+      "online": true,
       "bundleId": "com.luan.pairingcups",
       "adamId": "6838540660",
       "accent": "#1E6E7C",
@@ -1553,7 +1553,7 @@
     {
       "id": "TrailKit",
       "slug": "trail-kit",
-      "online": false,
+      "online": true,
       "bundleId": "com.luan.trailkit",
       "adamId": "6830031734",
       "accent": "#C24E2F",
