@@ -1,0 +1,87 @@
+name: Enable GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/enable-pages.yml
+
+permissions:
+  contents: read
+  pages: write
+
+jobs:
+  enable:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publish from main root and set homepage
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -u
+          repo="${{ github.repository }}"
+          accept="Accept: application/vnd.github+json"
+          version="X-GitHub-Api-Version: 2022-11-28"
+
+          echo "POST /repos/${repo}/pages"
+          post_code=$(curl -sS -o /tmp/pages-post.json -w '%{http_code}' \
+            -X POST \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "${accept}" \
+            -H "${version}" \
+            "https://api.github.com/repos/${repo}/pages" \
+            -d '{"build_type":"legacy","source":{"branch":"main","path":"/"}}')
+          echo "POST status ${post_code}"
+          cat /tmp/pages-post.json
+          echo
+
+          if [ "${post_code}" != "201" ] && [ "${post_code}" != "409" ]; then
+            echo "PUT /repos/${repo}/pages"
+            put_code=$(curl -sS -o /tmp/pages-put.json -w '%{http_code}' \
+              -X PUT \
+              -H "Authorization: Bearer ${GH_TOKEN}" \
+              -H "${accept}" \
+              -H "${version}" \
+              "https://api.github.com/repos/${repo}/pages" \
+              -d '{"build_type":"legacy","source":{"branch":"main","path":"/"}}')
+            echo "PUT status ${put_code}"
+            cat /tmp/pages-put.json
+            echo
+          fi
+
+          echo "GET /repos/${repo}/pages"
+          get_code=$(curl -sS -o /tmp/pages-get.json -w '%{http_code}' \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "${accept}" \
+            -H "${version}" \
+            "https://api.github.com/repos/${repo}/pages")
+          echo "GET status ${get_code}"
+          cat /tmp/pages-get.json
+          echo
+
+          echo "PATCH homepage"
+          home_code=$(curl -sS -o /tmp/homepage.json -w '%{http_code}' \
+            -X PATCH \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "${accept}" \
+            -H "${version}" \
+            "https://api.github.com/repos/${repo}" \
+            -d '{"homepage":"https://luanlzsn.github.io/apps-site/"}')
+          echo "PATCH status ${home_code}"
+          python3 - << 'PY'
+          import json
+          data=json.load(open("/tmp/homepage.json"))
+          if isinstance(data, dict):
+              print({k: data.get(k) for k in ("homepage","message","status","html_url")})
+          else:
+              print(type(data).__name__)
+          PY
+
+          python3 - << 'PY'
+          import json,sys
+          post=open("/tmp/pages-post.json").read()
+          get=json.load(open("/tmp/pages-get.json"))
+          ok=isinstance(get, dict) and get.get("source",{}).get("branch")=="main" and get.get("source",{}).get("path")=="/"
+          print("pages_source_ok", ok)
+          sys.exit(0 if ok else 1)
+          PY
